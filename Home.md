@@ -1,1 +1,1 @@
-Welcome to the tax-calculator wiki!
+此為稅率計算器維基。歡迎在此取用[[使用說明]]或開發者指示。
