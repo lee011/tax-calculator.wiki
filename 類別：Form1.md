@@ -18,7 +18,7 @@
 
     Public Class Form1
 
-Form1 型別包含下列非繼承成員。
+Form1 型別公開下列非繼承成員。
 
 ## 方法
 
