@@ -16,6 +16,7 @@
 
 ## 語法
 
+    '宣告
     Public Class Form1
 
 Form1 型別公開下列非繼承成員。
