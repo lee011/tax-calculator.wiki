@@ -19,7 +19,7 @@
     '宣告
     Public Class Form1
 
-Form1 型別公開下列非繼承成員。
+Form1 型別公開下列非繼承成員。如需受繼承成員之參考，請參閱 [Form 類別](https://msdn.microsoft.com/zh-tw/library/vstudio/system.windows.forms.form(v=vs.100).aspx)。
 
 ## 方法
 
